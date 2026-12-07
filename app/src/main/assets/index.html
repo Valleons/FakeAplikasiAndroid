@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#24272a">
+  <title>Fake Aplikasi</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="launcher">
+    <nav class="tabs" aria-label="Kategori aplikasi">
+      <button class="tab" data-category="Musik">Musik</button>
+      <button class="tab" data-category="AI">AI</button>
+      <button class="tab active" data-category="Sosial">Sosial</button>
+      <button class="tab" data-category="Emulator">Emulator</button>
+    </nav>
+
+    <section class="app-grid" id="appGrid" aria-live="polite"></section>
+
+    <div class="add-tile">
+      <button id="addBtn" class="add-button" aria-label="Tambah aplikasi">
+        <span class="plus">＋</span><span>Tambahkan</span>
+      </button>
+    </div>
+    <p class="note">Ikon aplikasi ini hanya pajangan dan tidak membuka aplikasi asli.</p>
+  </main>
+
+  <dialog id="addDialog">
+    <form id="addForm">
+      <div class="dialog-head">
+        <h2>Tambah aplikasi pajangan</h2>
+        <button type="button" id="closeDialog" class="close">×</button>
+      </div>
+      <label>Nama aplikasi<input id="appName" maxlength="28" required placeholder="Contoh: Aplikasi Saya"></label>
+      <label>Ikon / emoji<input id="appIcon" maxlength="5" placeholder="📱"></label>
+      <label>Kategori
+        <select id="appCategory">
+          <option>Sosial</option><option>Musik</option><option>AI</option><option>Emulator</option>
+        </select>
+      </label>
+      <button class="save-button" type="submit">Simpan</button>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>

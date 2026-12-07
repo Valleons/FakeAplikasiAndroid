@@ -1,0 +1,30 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;font-family:Roboto,"Arial",sans-serif}
+body{margin:0;min-height:100vh;color:#f7f7f7;background:#303234}
+.launcher{min-height:100vh;padding:calc(env(safe-area-inset-top) + 22px) 14px 24px;background:linear-gradient(180deg,#55585a 0%,#303234 52%,#17191b 100%)}
+.tabs{display:flex;align-items:center;justify-content:space-between;gap:8px;max-width:620px;margin:100px auto 72px;white-space:nowrap}
+.tab{border:0;background:transparent;color:#c3c4c5;font-size:clamp(16px,4vw,23px);font-weight:600;padding:8px 4px}
+.tab.active{color:#fff}
+.app-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:32px 10px;max-width:620px;margin:0 auto}
+.app-tile{min-width:0;display:flex;flex-direction:column;align-items:center;gap:9px;border:0;background:transparent;color:#fff;padding:0;cursor:default}
+.app-icon{width:min(19vw,82px);height:min(19vw,82px);min-width:58px;min-height:58px;max-width:82px;max-height:82px;border:2px solid #16191a;border-radius:23px;background:#f9fbff;box-shadow:0 0 0 2px #28d8e5,0 4px 9px #0008;display:grid;place-items:center;color:#1675e9;font-size:clamp(25px,7vw,42px);font-weight:900;overflow:hidden}
+.app-icon.dark{background:#15191f;color:#fff}
+.app-icon.red{background:#ed263d;color:#fff}
+.app-icon.blue{background:#f8fbff;color:#1675e9}
+.app-icon.black{background:#111;color:#fff}
+.app-icon.green{background:#10251b;color:#8de84a}
+.app-label{font-size:clamp(12px,3.5vw,16px);font-weight:600;text-align:center;line-height:1.15;max-width:100%;overflow-wrap:anywhere;text-shadow:0 1px 3px #000}
+.dot{color:#258cff;margin-right:4px}
+.add-tile{display:flex;justify-content:center;max-width:620px;margin:32px auto 0}
+.add-button{width:100px;height:100px;border:0;border-radius:22px;background:#ffffff18;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:14px}
+.plus{font-size:42px;line-height:1}
+.note{max-width:500px;margin:28px auto 0;text-align:center;color:#d1d1d1a8;font-size:11px}
+dialog{width:min(92vw,390px);border:1px solid #555;border-radius:16px;background:#202326;color:#fff;padding:20px}
+dialog::backdrop{background:#000b}
+.dialog-head{display:flex;justify-content:space-between;align-items:center}
+h2{font-size:18px;margin:0 0 14px}
+.close{background:none;border:0;color:#fff;font-size:27px}
+label{display:block;font-size:13px;color:#ccc;margin:14px 0}
+input,select{display:block;width:100%;margin-top:7px;padding:12px;border-radius:8px;border:1px solid #555;background:#111;color:#fff;font-size:15px}
+.save-button{width:100%;border:0;border-radius:9px;padding:13px;background:#6500e8;color:#fff;font-weight:700;margin-top:12px}
+@media(min-width:500px){.tabs{margin-top:110px;margin-bottom:85px}.app-grid{gap:38px 18px}}
